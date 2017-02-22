@@ -18,3 +18,7 @@ Due 2/13/2017
 Use an 'x' to mean multiplication instead of an '*' 
 
 If you use a '*' on the command line it expands to be files.
+
+## Hangman
+
+https://classroom.github.com/assignment-invitations/0ceaf60112f81f3eaaf48f98aa26964e
