@@ -21,4 +21,17 @@ If you use a '*' on the command line it expands to be files.
 
 ## Hangman
 
+Not Graded
+
+Create a hangman game using the Game Framework we've built so far. 
+We can respond to input form the user in the OnKeyPress / OnClick methods
+of our _State_ classes
+
+Accept the assignment using the link, then clone and open in IntelliJ
+
 https://classroom.github.com/assignment-invitations/0ceaf60112f81f3eaaf48f98aa26964e
+
+#### Break the problem down
+
+- Echo characters to the screen
+- Draw a stick figure
