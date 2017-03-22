@@ -36,3 +36,13 @@ https://classroom.github.com/assignment-invitations/0ceaf60112f81f3eaaf48f98aa26
 - Echo characters to the screen
   * When we press a key it should be routed to the `onKeyPress` function in the `MenuState`. You can store the characters there and then draw them in `render`
 - Draw a stick figure
+
+## Assignment 3 (Hangman)
+
+https://classroom.github.com/assignment-invitations/6dfcc4b5c2abd5060712ba0ad0efb950
+
+Due 3/31/2017
+
+
+
+
