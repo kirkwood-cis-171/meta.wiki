@@ -2,6 +2,10 @@ Welcome to the meta wiki!
 
 # Assignments
 
+## Assignment 5 (Game of Life)
+
+https://classroom.github.com/group-assignment-invitations/5cf186b625402b31e224abb7107f3755
+
 ## Assignment 4 (BrokenBall)
 
 https://classroom.github.com/group-assignment-invitations/f78f2b1e1e6139cf6b696416a3522d8e
